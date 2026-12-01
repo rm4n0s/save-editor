@@ -1,5 +1,9 @@
 # Save Editor
 
+<p align="center">
+  <img src="docs/logo.svg" width="160" alt="The logo of Save Editor: a floppy disk with a pencil">
+</p>
+
 A desktop editor for the save files of games. Open a save, change the money, the names, the flags and the
 stats the game keeps, and save it again. Everything happens on your computer; nothing is uploaded.
 
